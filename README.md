@@ -4,6 +4,15 @@
 
 > One line: Kavach stops UPI and phone scams before you tap "Pay", on the phone, in your own language.
 
+**Pitch deck:** [deck/kavach-deck.pdf](deck/kavach-deck.pdf) (10 slides; editable source in [deck/kavach-deck.html](deck/kavach-deck.html))
+
+## Status
+| Item | State |
+|---|---|
+| Idea, architecture, demo plan | Done (this document and the deck) |
+| Android app (QR guard, call guard, trust layer) | **Not started yet.** The build starts after Round 1; the order is in section 5. |
+| Datasets and accuracy numbers | None yet. Nothing in this repo claims measured accuracy. |
+
 ## 1. Problem
 First-time digital payers, seniors and small shopkeepers lose money to three patterns:
 - **Tampered shop QR codes**: a sticker over the genuine QR routes the payment to a fraudster.

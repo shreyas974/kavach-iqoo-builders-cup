@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kavach – Pitch Deck – Team Neurobots</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root {
+    --ink: #14211f; --muted: #52625f; --bg: #f6f3ec; --card: #ffffff;
+    --teal: #0f5c52; --teal-soft: #dcebe7; --amber: #a35d0a; --red: #b3372b; --green: #2c7a4b;
+    --line: #d9d4c7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #888; }
+  body { font-family: Inter, "DejaVu Sans", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide {
+    width: 1280px; height: 720px; background: var(--bg); position: relative; overflow: hidden;
+    padding: 56px 72px; page-break-after: always; break-after: page; margin: 0 auto;
+  }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  .kicker { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); font-weight: 700; margin-bottom: 14px; }
+  h1 { font-size: 76px; line-height: 1.02; letter-spacing: -0.02em; }
+  h2 { font-size: 44px; line-height: 1.1; letter-spacing: -0.015em; margin-bottom: 26px; max-width: 1040px; }
+  p, li { font-size: 22px; line-height: 1.45; color: var(--ink); }
+  .muted { color: var(--muted); }
+  .foot { position: absolute; left: 72px; right: 72px; bottom: 26px; display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); letter-spacing: .04em; }
+  .grid { display: grid; gap: 22px; }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px 26px; }
+  .card h3 { font-size: 24px; margin-bottom: 10px; }
+  .card p { font-size: 19px; }
+  .tag { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: var(--teal-soft); color: var(--teal); margin-bottom: 12px; }
+  .tag.amber { background: #f6e3c8; color: #8a4f0c; }
+  .tag.red { background: #f3d6d2; color: var(--red); }
+  .tag.green { background: #d6ebdd; color: var(--green); }
+  .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: var(--teal); }
+  table { border-collapse: collapse; width: 100%; font-size: 19px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--teal-soft); color: var(--teal); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+  tr:last-child td { border-bottom: none; }
+  .flow { display: flex; align-items: stretch; gap: 18px; margin-top: 10px; }
+  .col { display: flex; flex-direction: column; gap: 14px; flex: 1; }
+  .box { background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; padding: 14px 18px; font-size: 18px; line-height: 1.3; }
+  .box b { display: block; font-size: 17px; color: var(--teal); margin-bottom: 2px; }
+  .core { background: var(--teal); color: #fff; border: none; justify-content: center; display: flex; flex-direction: column; text-align: center; padding: 24px; }
+  .core b { color: #cfe8e2; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; }
+  .core span { font-size: 28px; font-weight: 700; line-height: 1.15; margin-top: 8px; }
+  .arrow { align-self: center; font-size: 34px; color: var(--teal); }
+  ul { padding-left: 26px; }
+  li { margin-bottom: 8px; }
+  .big { font-size: 30px; line-height: 1.3; }
+  .tight h2 { font-size: 38px; margin-bottom: 18px; }
+  .tight .grid { gap: 16px; }
+  .tight .card { padding: 16px 22px; }
+  .tight .card h3 { font-size: 21px; margin-bottom: 6px; }
+  .tight .card li { font-size: 17px; line-height: 1.35; margin-bottom: 3px; }
+  .tight .card p { font-size: 17px; line-height: 1.38; }
+  .tight .tag { margin-bottom: 8px; }
+  .pill-row { display: flex; gap: 12px; margin-top: 18px; }
+  .pill { white-space: nowrap; padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 18px; color: #fff; }
+  .light-r { background: var(--red); } .light-a { background: var(--amber); } .light-g { background: var(--green); }
+</style>
+</head>
+<body>
+
+<!-- 1 TITLE -->
+<section class="slide" style="background: var(--teal); color:#fff;">
+  <div class="kicker" style="color:#cfe8e2;">iQOO Builders Cup · India Edition · FinTech and Commerce</div>
+  <h1 style="margin-top: 110px;">Kavach</h1>
+  <p class="big" style="color:#e4f2ee; margin-top: 22px; max-width: 900px;">Stop the scam before you tap&nbsp;&ldquo;Pay&rdquo;. On the phone, in your own language.</p>
+  <p style="color:#cfe8e2; margin-top: 70px; font-size: 20px;">Team Neurobots · Shreyas Gowda G.S</p>
+  <div class="foot" style="color:#cfe8e2;"><span>On-device AI guardian for UPI and call scams</span><span>1</span></div>
+</section>
+
+<!-- 2 PROBLEM -->
+<section class="slide">
+  <div class="kicker">The problem</div>
+  <h2>UPI runs on trust. Scammers attack the moment of payment.</h2>
+  <div class="grid g3">
+    <div class="card"><span class="tag red">Tampered QR</span><h3>The sticker swap</h3><p>A fake QR is pasted over the shop's real one. The money goes to a stranger, and the shopkeeper never sees it.</p></div>
+    <div class="card"><span class="tag red">Collect trap</span><h3>"Approve to receive"</h3><p>The victim is told money is coming in, and approves a request that takes money out.</p></div>
+    <div class="card"><span class="tag red">Fake officer</span><h3>"Digital arrest" calls</h3><p>A caller posing as police or a bank officer keeps the victim on the line, creates fear, and pushes for payment, OTP or screen sharing.</p></div>
+  </div>
+  <p style="margin-top: 30px;" class="muted">Who suffers: first-time digital payers, senior citizens, small shopkeepers, and people who are most comfortable in Hindi, Kannada or other regional languages.</p>
+  <div class="foot"><span>Kavach · Team Neurobots</span><span>2</span></div>
+</section>
+
+<!-- 3 GAP -->
+<section class="slide">
+  <div class="kicker">Why this keeps happening</div>
+  <h2>Help usually arrives after the money has gone.</h2>
+  <div class="grid g3">
+    <div class="card"><h3>Too late</h3><p>Most protection works after the payment: complaints, freezes, chargebacks. The victim has already acted under pressure.</p></div>
+    <div class="card"><h3>Too English</h3><p>Warnings and advisories assume the user reads English fine print. Many at-risk users don't.</p></div>
+    <div class="card"><h3>Too cloud-bound</h3><p>Sending live call audio to a server is a privacy problem and fails on weak networks.</p></div>
+  </div>
+  <p class="big" style="margin-top: 34px;">The right place to stop a scam is the phone in the victim's hand, <b>before</b> the tap.</p>
+  <div class="foot"><span>Kavach · Team Neurobots</span><span>3</span></div>
+</section>
+
+<!-- 4 SOLUTION -->
+<section class="slide">
+  <div class="kicker">The solution</div>
+  <h2>Kavach: three guards that run before you pay.</h2>
+  <div class="grid g3">
+    <div class="card"><span class="tag">Camera</span><h3>QR check</h3><p>Point at the shop QR. Kavach reads the payee, reads the signboard with OCR, and warns if the names don't match or the UPI ID looks risky.</p></div>
+    <div class="card"><span class="tag">Microphone</span><h3>Call guard</h3><p>An on-device speech model and classifier spot coercion patterns, such as fake police, OTP and screen-share demands, and speak a warning.</p></div>
+    <div class="card"><span class="tag">Notifications and SMS</span><h3>Plain-words explainer</h3><p>Collect requests and suspicious payment messages are explained in plain language so nobody "pays to receive".</p></div>
+  </div>
+  <div class="pill-row">
+    <span class="pill light-g">Green: looks fine</span><span class="pill light-a">Amber: check first</span><span class="pill light-r">Red: stop, do not pay</span>
+    <span class="muted" style="align-self:center; font-size:18px; margin-left:8px;">Spoken in Hindi, Kannada or English. Kavach only warns; it never blocks or handles payments.</span>
+  </div>
+  <div class="foot"><span>Kavach · Team Neurobots</span><span>4</span></div>
+</section>
+
+<!-- 5 ARCHITECTURE -->
+<section class="slide">
+  <div class="kicker">How it works</div>
+  <h2>Three inputs, one risk engine, one clear answer.</h2>
+  <div class="flow">
+    <div class="col">
+      <div class="box"><b>Camera</b>QR decode + signboard OCR (ML Kit)</div>
+      <div class="box"><b>Microphone</b>On-device ASR (Vosk / Whisper-tiny) &rarr; scam-script classifier (TFLite)</div>
+      <div class="box"><b>SMS / notifications</b>Collect-request and payment-message parser</div>
+    </div>
+    <div class="arrow">&rarr;</div>
+    <div class="col"><div class="box core" style="flex:1;"><b>Risk engine</b><span>Name match + UPI ID checks + coercion score</span><p style="color:#cfe8e2; font-size:17px; margin-top:12px;">Green / amber / red with a one-line reason</p></div></div>
+    <div class="arrow">&rarr;</div>
+    <div class="col">
+      <div class="box"><b>Spoken warning</b>Hindi, Kannada, English (Android TTS)</div>
+      <div class="box"><b>Visual risk card</b>The reason in plain words</div>
+      <div class="box"><b>Trusted-contact alert</b>Optional, end-to-end encrypted</div>
+    </div>
+  </div>
+  <p class="muted" style="margin-top: 26px; font-size: 19px;">Signed threat-list updates (ML-DSA) feed the risk engine with known-bad payee IDs. All inference runs on the phone.</p>
+  <div class="foot"><span>Kavach · Team Neurobots</span><span>5</span></div>
+</section>
+
+<!-- 6 PHONE CENTRAL -->
+<section class="slide">
+  <div class="kicker">Why the phone is central</div>
+  <h2>Camera, voice and on-device AI: all three do real work.</h2>
+  <table>
+    <tr><th style="width:18%">Phone capability</th><th style="width:34%">What Kavach does with it</th><th>Why it has to be on the phone</th></tr>
+    <tr><td><b>Camera</b></td><td>Reads the QR and the shop signboard together</td><td>The scam is physical; only the camera sees the sticker and the sign side by side</td></tr>
+    <tr><td><b>Microphone</b></td><td>Listens for coercion language during a call</td><td>Raw call audio never leaves the device, which protects privacy and works offline</td></tr>
+    <tr><td><b>On-device AI</b></td><td>ASR, classifier, OCR and TTS run locally</td><td>Warnings must arrive in a second or two, even on weak networks</td></tr>
+    <tr><td><b>Speaker</b></td><td>Speaks the warning in the user's language</td><td>Many at-risk users respond to voice more than to text</td></tr>
+  </table>
+  <div class="foot"><span>Kavach · Team Neurobots</span><span>6</span></div>
+</section>
+
+<!-- 7 TRUST -->
+<section class="slide tight">
+  <div class="kicker">Trust and security</div>
+  <h2>Private by design, and hard to poison.</h2>
+  <div class="grid g2">
+    <div class="card"><h3>Privacy</h3><ul><li>Audio and OCR processed on-device</li><li>No audio stored; transcripts kept in memory only</li><li>Explicit consent screen before the mic is used</li></ul></div>
+    <div class="card"><h3>Post-quantum secured updates</h3><ul><li>Threat-list updates signed with <b>ML-DSA</b> (FIPS 204)</li><li>Hybrid <b>X25519 + ML-KEM</b> channel for sensitive alerts</li><li>Tampered or replayed updates are rejected on the phone</li></ul></div>
+    <div class="card"><h3>Safe scope</h3><ul><li>Warns only; never blocks a payment</li><li>Never touches a UPI PIN</li><li>Does not replace bank or NPCI controls</li></ul></div>
+    <div class="card"><h3>Honest limits</h3><ul><li>Android limits call recording, so Kavach uses speaker mode or a user-started "scan this call"</li><li>Accuracy is reported on a labelled synthetic dataset, not claimed for real-world calls</li></ul></div>
+  </div>
+  <div class="foot"><span>Kavach · Team Neurobots</span><span>7</span></div>
+</section>
+
+<!-- 8 PLAN -->
+<section class="slide">
+  <div class="kicker">Feasibility and plan</div>
+  <h2>Built from standard parts, in the order that protects the demo.</h2>
+  <table>
+    <tr><th style="width:22%">Stage</th><th style="width:46%">What gets built</th><th>Done when</th></tr>
+    <tr><td><b>1. QR guard</b></td><td>ML Kit QR decode, signboard OCR, name-match score, risk card</td><td>A genuine and a tampered QR give green and red on the iQOO phone</td></tr>
+    <tr><td><b>2. Call guard</b></td><td>On-device ASR + TFLite classifier + spoken warning</td><td>A scripted fake-officer call triggers a warning within seconds</td></tr>
+    <tr><td><b>3. Trust layer</b></td><td>ML-DSA signed threat list, hybrid channel, trusted-contact alert</td><td>A tampered list update is rejected live</td></tr>
+    <tr><td><b>4. Polish</b></td><td>Three languages, collect-request explainer, offline run, latency and battery numbers</td><td>The 3-minute demo runs end to end in airplane mode</td></tr>
+  </table>
+  <p class="muted" style="margin-top: 20px; font-size: 19px;">Stack: Kotlin / Jetpack Compose, ML Kit, Vosk or whisper.cpp, TFLite, Android TTS, Open Quantum Safe or Bouncy Castle.</p>
+  <div class="foot"><span>Kavach · Team Neurobots</span><span>8</span></div>
+</section>
+
+<!-- 9 IMPACT & VIABILITY -->
+<section class="slide tight">
+  <div class="kicker">Impact and viability</div>
+  <h2>A real user, a clear buyer, and a path past the hackathon.</h2>
+  <div class="grid g2">
+    <div class="card"><span class="tag green">Impact</span><h3>Who it protects</h3><p>First-time payers, seniors and small merchants. The warning lands at the exact moment a loss can still be prevented, in the user's own language.</p></div>
+    <div class="card"><span class="tag amber">Viability</span><h3>Who pays</h3><p>Individuals rarely pay for safety, so the route is B2B2C: banks, UPI apps and telcos embed Kavach (SDK or white-label), and merchant aggregators offer a QR-integrity check for their shopkeepers.</p></div>
+    <div class="card"><span class="tag">Differentiator</span><h3>Why Kavach</h3><p>It checks the physical QR against the signboard, listens for coercion during the call, and speaks the warning in regional languages, all on-device.</p></div>
+    <div class="card"><span class="tag red">Risk</span><h3>What could go wrong</h3><p>False alarms, and Android call-audio limits. We answer with graded warnings, not hard blocks, plus measured precision and recall on a stated dataset.</p></div>
+  </div>
+  <div class="foot"><span>Kavach · Team Neurobots</span><span>9</span></div>
+</section>
+
+<!-- 10 DEMO / CLOSE -->
+<section class="slide" style="background: var(--teal); color:#fff;">
+  <div class="kicker" style="color:#cfe8e2;">The 3-minute demo</div>
+  <h2 style="color:#fff;">What you will see on the iQOO phone.</h2>
+  <ol style="font-size: 24px; line-height: 1.5; padding-left: 32px; color:#fff;">
+    <li style="color:#fff; font-size:24px;">A genuine shop QR scans <b>green</b>.</li>
+    <li style="color:#fff; font-size:24px;">A tampered QR, whose payee doesn't match the signboard, turns <b>red</b> and the phone speaks the warning.</li>
+    <li style="color:#fff; font-size:24px;">A fake-officer call plays on speaker; Kavach interrupts it.</li>
+    <li style="color:#fff; font-size:24px;">Airplane mode on: everything still works. A tampered threat-list update is rejected.</li>
+  </ol>
+  <p class="big" style="margin-top: 36px; color:#e4f2ee;">Kavach makes the phone itself the last line of defence in India's UPI economy.</p>
+  <div class="foot" style="color:#cfe8e2;"><span>Team Neurobots · github.com/shreyas974/kavach-iqoo-builders-cup</span><span>10</span></div>
+</section>
+
+</body>
+</html>
