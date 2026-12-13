@@ -4,7 +4,7 @@
 
 > One line: Kavach stops UPI and phone scams before you tap "Pay", on the phone, in your own language.
 
-**Pitch deck:** [deck/kavach-deck.pdf](deck/kavach-deck.pdf) (10 slides; editable source in [deck/kavach-deck.html](deck/kavach-deck.html))
+**Pitch deck (12 slides):** [PDF](deck/kavach-deck.pdf) · [PowerPoint with speaker notes](deck/kavach-deck.pptx) · [editable HTML source](deck/kavach-deck.html)
 
 ## Status
 | Item | State |
